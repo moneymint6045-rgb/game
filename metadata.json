@@ -1,0 +1,6 @@
+{
+  "name": "Carrom Club",
+  "description": "A tactile tabletop Carrom board game with realistic flick physics, Queen cover rules, a smart AI opponent, and pass-and-play multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
